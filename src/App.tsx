@@ -123,7 +123,10 @@ export default function App() {
       <section id="contact">
         <div className="bg-[#363839] h-14"></div>
         <div className="bg-[#282A2B] border-t border-[#4b4c4d] text-[#8C8989] py-5 px-20 md:px-10 text-xs flex flex-col-reverse md:flex-row items-center gap-4 md:gap-6">
-          <p>Copyright 2015 Colos Grup Srl | All Rights Reserved</p>
+          <p>
+            Copyright {new Date().getFullYear()} Colos Grup Srl | All Rights
+            Reserved
+          </p>
           <div className="grid grid-cols-2 md:grid-cols-4 grow gap-6">
             <Contanct
               title="Адрес"
